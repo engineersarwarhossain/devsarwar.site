@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#11153e">
+  <meta name="description" content="Sarwar Hossain — Electronics, embedded systems, IoT, automation, and web development. Explore projects, experiments, and practical technology builds.">
+  <title>Sarwar Hossain | Engineer & Creative Developer</title>
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Inline icon library: the page does not depend on an external icon CDN. -->
+  <svg class="svg-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-code" viewBox="0 0 24 24"><path d="m8 5-7 7 7 7M16 5l7 7-7 7M14 3l-4 18"/></symbol>
+    <symbol id="i-send" viewBox="0 0 24 24"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5M12 15V3"/></symbol>
+    <symbol id="i-folder" viewBox="0 0 24 24"><path d="M3 6a2 2 0 0 1 2-2h5l2 3h7a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/><path d="M3 9h18"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="10" cy="7" r="4"/><path d="M20 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+    <symbol id="i-trophy" viewBox="0 0 24 24"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0Z"/><path d="M7 6H3v2a4 4 0 0 0 4 4M17 6h4v2a4 4 0 0 1-4 4"/></symbol>
+    <symbol id="i-cap" viewBox="0 0 24 24"><path d="m2 10 10-5 10 5-10 5Z"/><path d="M6 12v5c4 3 8 3 12 0v-5M22 10v6"/></symbol>
+    <symbol id="i-settings" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="m19.4 15 1.4 1.1-1.4 2.4-1.7-.6a8 8 0 0 1-2 1.1l-.3 1.8h-2.8l-.3-1.8a8 8 0 0 1-2-1.1l-1.7.6-1.4-2.4L8.6 15a8 8 0 0 1 0-2l-1.4-1.1 1.4-2.4 1.7.6a8 8 0 0 1 2-1.1l.3-1.8h2.8l.3 1.8a8 8 0 0 1 2 1.1l1.7-.6 1.4 2.4-1.4 1.1a8 8 0 0 1 0 2Z" transform="translate(-2 -1)"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></symbol>
+    <symbol id="i-cpu" viewBox="0 0 24 24"><rect x="5" y="5" width="14" height="14" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 1v4M15 1v4M9 19v4M15 19v4M1 9h4M1 15h4M19 9h4M19 15h4"/></symbol>
+    <symbol id="i-python" viewBox="0 0 24 24"><path d="M12 2c-4 0-4 2-4 4v3h8v2H5a3 3 0 0 0-3 3v2c0 2 2 4 5 4h2v-4a3 3 0 0 1 3-3h5c3 0 5-2 5-5V7c0-3-2-5-5-5Z"/><circle cx="10" cy="5" r=".8" fill="currentColor" stroke="none"/><circle cx="14" cy="19" r=".8" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-infinity" viewBox="0 0 24 24"><path d="M7 16c-2.5 0-4-1.8-4-4s1.5-4 4-4c4 0 6 8 10 8 2.5 0 4-1.8 4-4s-1.5-4-4-4c-4 0-6 8-10 8Z"/></symbol>
+    <symbol id="i-world" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2c3 3 3 17 0 20M12 2c-3 3-3 17 0 20M4.5 5.5h15M4.5 18.5h15"/></symbol>
+    <symbol id="i-circuit" viewBox="0 0 24 24"><path d="M12 2v4m0 12v4M2 12h4m12 0h4M7 7l2 2m6 6 2 2M17 7l-2 2m-6 6-2 2"/><rect x="7" y="7" width="10" height="10" rx="2"/></symbol>
+    <symbol id="i-cloud" viewBox="0 0 24 24"><path d="M6 18a4 4 0 0 1-.5-8A6 6 0 0 1 17 8a5 5 0 0 1 1 10Z"/><path d="M12 11v7m-3-3 3 3 3-3"/></symbol>
+    <symbol id="i-robot" viewBox="0 0 24 24"><rect x="4" y="7" width="16" height="12" rx="3"/><path d="M12 3v4M8 12h.01M16 12h.01M9 16h6M2 11v4M22 11v4"/></symbol>
+    <symbol id="i-tools" viewBox="0 0 24 24"><path d="M14 7 7 14l-3-3 7-7M14 7l3 3M3 21l6-6M13 13l8 8M17 3l4 4M16 4l4 4"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M14 3h7v7M10 14 21 3"/><path d="M19 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h6"/></symbol>
+    <symbol id="i-github" viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.9a3.4 3.4 0 0 0-.9-2.7c3-.3 6.1-1.5 6.1-6.8A5.3 5.3 0 0 0 19.8 4 4.9 4.9 0 0 0 19.7.5S18.5.2 16 2.1a13.5 13.5 0 0 0-7 0C6.5.2 5.3.5 5.3.5A4.9 4.9 0 0 0 5.2 4 5.3 5.3 0 0 0 3.8 7.6c0 5.3 3.1 6.5 6.1 6.8A3.4 3.4 0 0 0 9 17.1V22" transform="translate(1 1) scale(.92)"/></symbol>
+    <symbol id="i-youtube" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="m10 9 5 3-5 3Z" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-facebook" viewBox="0 0 24 24"><path d="M15 3h-3a5 5 0 0 0-5 5v3H4v4h3v6h4v-6h3l1-4h-4V8a1 1 0 0 1 1-1h3Z"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M4 9v11M4 4v.01M9 20v-6a4 4 0 0 1 8 0v6M9 9v11M2 2h20v20H2z"/></symbol>
+    <symbol id="i-chevron-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8Z" fill="currentColor" stroke="none"/></symbol>
+  </svg>
+
+  <header class="site-header" id="top">
+    <div class="container nav-wrap">
+      <a class="brand" href="#home" aria-label="Sarwar Hossain home">
+        <span class="brand-mark"><svg class="icon icon-code"><use href="#i-code"/></svg></span>
+        <span class="brand-copy"><strong>Sarwar Hossain</strong><small>Engineer &amp; Developer</small></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav">
+        <svg class="icon"><use href="#i-menu"/></svg>
+      </button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+        <a class="nav-link is-active" href="#home">Home</a>
+        <a class="nav-link" href="#about">About</a>
+        <a class="nav-link nav-project-link" href="#projects">Projects <svg class="icon icon-xs"><use href="#i-chevron-down"/></svg></a>
+        <a class="nav-link" href="#skills">Skills</a>
+        <a class="nav-link" href="#testimonials">Testimonials</a>
+        <a class="nav-link" href="#blog">Blog</a>
+        <a class="nav-link" href="#contact">Contact</a>
+        <a class="button button-primary nav-hire" href="#contact"><svg class="icon icon-sm"><use href="#i-send"/></svg> Hire Me</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero-circuit hero-circuit-left" aria-hidden="true">
+        <svg viewBox="0 0 180 330" preserveAspectRatio="none"><g fill="none" stroke="currentColor" stroke-width="1.2"><path d="M-8 35h38l26 26h42M-8 72h52l22 22h34M-8 115h31l25-25h33M-8 154h47l21-21h43M-8 205h35l25-25h42M-8 248h44l27-27h41M-8 292h58l26-26h25"/><path d="M28 4v44l-20 20M92 94v35l-19 19M83 178v30l-21 21M108 253v36"/></g><g fill="currentColor"><circle cx="98" cy="61" r="4"/><circle cx="100" cy="94" r="4"/><circle cx="56" cy="90" r="4"/><circle cx="103" cy="133" r="4"/><circle cx="102" cy="180" r="4"/><circle cx="116" cy="266" r="4"/></g></svg>
+      </div>
+      <div class="hero-circuit hero-circuit-right" aria-hidden="true">
+        <svg viewBox="0 0 180 330" preserveAspectRatio="none"><g fill="none" stroke="currentColor" stroke-width="1.2"><path d="M190 20h-45l-22 23H92M190 65h-56l-23 23H80M190 103h-33l-29 29H94M190 153h-48l-28 28H81M190 207h-43l-22 22H93M190 262h-58l-20 20H75"/><path d="M148 6v35l-22 22M86 91v27l22 22M81 182v31l-21 21M92 231v35"/></g><g fill="currentColor"><circle cx="91" cy="43" r="4"/><circle cx="80" cy="88" r="4"/><circle cx="94" cy="132" r="4"/><circle cx="81" cy="181" r="4"/><circle cx="75" cy="282" r="4"/></g></svg>
+      </div>
+      <div class="hero-beam hero-beam-one" aria-hidden="true"></div><div class="hero-beam hero-beam-two" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="eyebrow-pill">Hello, I'm</span>
+          <h1 id="hero-title">Sarwar <span>Hossain</span></h1>
+          <h2>Engineer &amp; Creative <em>Developer</em></h2>
+          <p class="hero-intro">I build practical solutions with electronics, embedded systems, IoT, and web technologies. I love turning ideas into real-world projects.</p>
+          <div class="hero-actions">
+            <a class="button button-primary button-lg" href="#projects"><svg class="icon icon-sm"><use href="#i-send"/></svg> View My Projects <svg class="icon icon-sm"><use href="#i-arrow-right"/></svg></a>
+            <a class="button button-outline button-lg cv-button" href="#contact" data-cv-button><svg class="icon icon-sm"><use href="#i-download"/></svg> Download CV</a>
+          </div>
+          <div class="hero-stats" aria-label="Highlights">
+            <div class="stat"><span class="stat-icon"><svg class="icon"><use href="#i-folder"/></svg></span><span><strong>08</strong><small>Featured Projects</small></span></div>
+            <div class="stat"><span class="stat-icon"><svg class="icon"><use href="#i-cpu"/></svg></span><span><strong>04+</strong><small>Technology Areas</small></span></div>
+            <div class="stat"><span class="stat-icon"><svg class="icon"><use href="#i-trophy"/></svg></span><span><strong>10 mo</strong><small>Industrial Attachment</small></span></div>
+          </div>
+        </div>
+        <div class="hero-visual" aria-label="Portrait of Sarwar Hossain">
+          <div class="portrait-halo"></div><div class="portrait-orbit portrait-orbit-one"></div><div class="portrait-orbit portrait-orbit-two"></div>
+          <div class="portrait-dot portrait-dot-one"></div><div class="portrait-dot portrait-dot-two"></div>
+          <img class="hero-portrait" src="assets/images/sarwar-portrait.webp" alt="Sarwar Hossain wearing a purple shirt and glasses" fetchpriority="high">
+          <div class="floating-chip chip-embedded"><svg class="icon"><use href="#i-cpu"/></svg><span><strong>Embedded</strong><small>Systems &amp; IoT</small></span></div>
+          <div class="floating-chip chip-code"><svg class="icon"><use href="#i-code"/></svg><span><strong>Build · Test · Learn</strong><small>Turning ideas into work</small></span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="about-section section-light" id="about" aria-labelledby="about-heading">
+      <div class="container about-grid">
+        <div class="about-copy">
+          <div class="section-kicker"><span></span> About Me</div>
+          <h2 id="about-heading">Turning Ideas Into<br><span>Smart Solutions</span></h2>
+          <p>I'm Sarwar Hossain, an Electronics Diploma Engineer with a strong interest in embedded systems, IoT, and full-stack development. I enjoy working with Arduino, ESP32, Raspberry Pi, and Python.</p>
+          <a class="button button-soft-outline" href="#journey">Learn More <svg class="icon icon-sm"><use href="#i-arrow-right"/></svg></a>
+        </div>
+        <div class="about-facts" aria-label="Personal information">
+          <div class="fact"><span class="fact-icon"><svg class="icon"><use href="#i-cap"/></svg></span><span><strong>Diploma in Electronics</strong><small>Jhenaidah Polytechnic Institute</small></span></div>
+          <div class="fact"><span class="fact-icon"><svg class="icon"><use href="#i-settings"/></svg></span><span><strong>Electrical Diploma</strong><small>Upcoming</small></span></div>
+          <div class="fact"><span class="fact-icon"><svg class="icon"><use href="#i-pin"/></svg></span><span><strong>Jhenaidah, Bangladesh</strong></span></div>
+          <div class="fact"><span class="fact-icon"><svg class="icon"><use href="#i-mail"/></svg></span><span><a href="mailto:devsarwar@gmail.com">devsarwar@gmail.com</a></span></div>
+          <div class="fact"><span class="fact-icon"><svg class="icon"><use href="#i-globe"/></svg></span><span><a href="https://devsarwar.site" target="_blank" rel="noopener">devsarwar.site</a></span></div>
+        </div>
+        <div class="journey-card" id="journey">
+          <h3>My Journey</h3>
+          <ol class="timeline">
+            <li><span class="timeline-year">2025</span><p>Completed Govt. Freelancing Training <small>(e-Learning &amp; Earning Ltd., 6th Batch)</small></p></li>
+            <li><span class="timeline-year">2024</span><p>Industrial Attachment (UK Automation) <small>— 10 months</small></p></li>
+            <li><span class="timeline-year">2023</span><p>Built Handheld Game Console <small>(ESP32 + OLED)</small></p></li>
+            <li><span class="timeline-year">2022</span><p>Started Learning Python &amp; IoT Projects</p></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section class="projects-section section-light" id="projects" aria-labelledby="projects-heading">
+      <div class="container">
+        <div class="section-heading-row">
+          <div>
+            <div class="section-kicker"><span></span> My Previous Works</div>
+            <p class="section-subtitle" id="projects-heading">Some of my recent projects and contributions</p>
+          </div>
+          <a class="button button-soft-outline" href="#projects">View All Projects <svg class="icon icon-sm"><use href="#i-arrow-right"/></svg></a>
+        </div>
+        <div class="project-grid">
+          <article class="project-card">
+            <a class="project-image-link" href="/esp32-control/" aria-label="Open ESP32 Home Control demo"><img src="assets/images/esp32-home-control.jpg" alt="ESP32 development board on a workbench" loading="lazy"><span class="project-badge">IoT Project</span></a>
+            <div class="project-body"><h3>ESP32 Home Control Web App</h3><p>Control 7 loads (4 lights + 3 fans) from a responsive web interface.</p><div class="project-meta"><span><svg class="icon icon-xs"><use href="#i-code"/></svg> Arduino / ESP32</span><a href="/esp32-control/" class="project-link">View Project <svg class="icon icon-xs"><use href="#i-arrow-right"/></svg></a></div></div>
+          </article>
+          <article class="project-card">
+            <a class="project-image-link" href="/smart-clock/" aria-label="Open Advanced Multifunctional Clock demo"><img src="assets/images/multifunctional-clock.jpg" alt="OLED multifunctional clock display" loading="lazy"><span class="project-badge">Embedded</span></a>
+            <div class="project-body"><h3>Advanced Multifunctional Clock</h3><p>Clock, alarm, stopwatch, timer, and more with an OLED display.</p><div class="project-meta"><span><svg class="icon icon-xs"><use href="#i-code"/></svg> Arduino Nano</span><a href="/smart-clock/" class="project-link">View Project <svg class="icon icon-xs"><use href="#i-arrow-right"/></svg></a></div></div>
+          </article>
+          <article class="project-card">
+            <a class="project-image-link" href="/robot-car/" aria-label="Open Smart Robot Car demo"><img src="assets/images/robot-car.jpg" alt="Small four-wheel DIY robot car" loading="lazy"><span class="project-badge">Robotics</span></a>
+            <div class="project-body"><h3>Smart Robot Car</h3><p>Obstacle-avoiding robot car using an ESP32-based control system.</p><div class="project-meta"><span><svg class="icon icon-xs"><use href="#i-circuit"/></svg> Robotics</span><a href="/robot-car/" class="project-link">View Project <svg class="icon icon-xs"><use href="#i-arrow-right"/></svg></a></div></div>
+          </article>
+          <article class="project-card">
+            <a class="project-image-link" href="/pcb-design/" aria-label="Open Custom PCB Design project"><img src="assets/images/pcb-design.jpg" alt="Custom electronics PCB and microcontroller components" loading="lazy"><span class="project-badge">Electronics</span></a>
+            <div class="project-body"><h3>Custom PCB Design</h3><p>PCB concepts and electronics design for custom circuit projects.</p><div class="project-meta"><span><svg class="icon icon-xs"><use href="#i-circuit"/></svg> PCB Design</span><a href="/pcb-design/" class="project-link">View Project <svg class="icon icon-xs"><use href="#i-arrow-right"/></svg></a></div></div>
+          </article>
+          <article class="project-card">
+            <a class="project-image-link" href="/electrohub/" aria-label="Open ElectroHub demo"><img src="assets/images/electrohub.jpg" alt="Electronics online shop website on a laptop" loading="lazy"><span class="project-badge">E-Commerce</span></a>
+            <div class="project-body"><h3>ElectroHub</h3><p>An electronics e-commerce and technical blog platform concept.</p><div class="project-meta"><span><svg class="icon icon-xs"><use href="#i-code"/></svg> Web App</span><a href="/electrohub/" class="project-link">Live Demo <svg class="icon icon-xs"><use href="#i-external"/></svg></a></div></div>
+          </article>
+          <article class="project-card">
+            <a class="project-image-link" href="/portfolio-demo/" aria-label="Open Portfolio Website demo"><img src="assets/images/portfolio-website.jpg" alt="Laptop showing a developer portfolio interface" loading="lazy"><span class="project-badge">Portfolio</span></a>
+            <div class="project-body"><h3>Portfolio Website</h3><p>A responsive personal portfolio with modern UI details.</p><div class="project-meta"><span><svg class="icon icon-xs"><use href="#i-code"/></svg> Web Development</span><a href="/portfolio-demo/" class="project-link">Live Demo <svg class="icon icon-xs"><use href="#i-external"/></svg></a></div></div>
+          </article>
+          <article class="project-card">
+            <a class="project-image-link" href="/electronics-learn/" aria-label="Open Electronics Learning Hub demo"><img src="assets/images/electronics-learning.jpg" alt="Electronics learning books and a small learning setup" loading="lazy"><span class="project-badge">Learning</span></a>
+            <div class="project-body"><h3>Electronics Learning Hub</h3><p>Technical guides, lessons, and learning resources for makers.</p><div class="project-meta"><span><svg class="icon icon-xs"><use href="#i-cap"/></svg> Education</span><a href="/electronics-learn/" class="project-link">Live Demo <svg class="icon icon-xs"><use href="#i-external"/></svg></a></div></div>
+          </article>
+          <article class="project-card">
+            <a class="project-image-link" href="/web-experiments/" aria-label="Open Web Experiments demo"><img src="assets/images/web-experiments.jpg" alt="Code editor on a developer screen" loading="lazy"><span class="project-badge">Web Tools</span></a>
+            <div class="project-body"><h3>UI &amp; Web Experiments</h3><p>Interactive web tools, interface concepts, and prototypes.</p><div class="project-meta"><span><svg class="icon icon-xs"><use href="#i-code"/></svg> JavaScript</span><a href="/web-experiments/" class="project-link">Live Demo <svg class="icon icon-xs"><use href="#i-external"/></svg></a></div></div>
+          </article>
+        </div>
+        <p class="project-note"><svg class="icon icon-xs"><use href="#i-folder"/></svg> Demo paths are starter links. Update them when each project is uploaded to your hosting.</p>
+      </div>
+    </section>
+
+    <section class="skills-section section-light" id="skills" aria-labelledby="skills-heading">
+      <div class="container">
+        <div class="section-heading-row compact-heading">
+          <div><div class="section-kicker"><span></span> Skills &amp; Services</div><p class="section-subtitle" id="skills-heading">What I can do for you</p></div>
+        </div>
+        <div class="skills-grid">
+          <article class="skill-card"><span class="skill-icon purple"><svg class="icon"><use href="#i-cpu"/></svg></span><h3>Embedded<br>Systems</h3></article>
+          <article class="skill-card"><span class="skill-icon blue"><svg class="icon"><use href="#i-python"/></svg></span><h3>Python<br>Programming</h3></article>
+          <article class="skill-card"><span class="skill-icon teal"><svg class="icon"><use href="#i-infinity"/></svg></span><h3>Arduino<br>&amp; ESP32</h3></article>
+          <article class="skill-card"><span class="skill-icon blue"><svg class="icon"><use href="#i-world"/></svg></span><h3>Web<br>Development</h3></article>
+          <article class="skill-card"><span class="skill-icon violet"><svg class="icon"><use href="#i-circuit"/></svg></span><h3>Electronics<br>&amp; Circuit Design</h3></article>
+          <article class="skill-card"><span class="skill-icon blue"><svg class="icon"><use href="#i-cloud"/></svg></span><h3>IoT<br>Solutions</h3></article>
+          <article class="skill-card"><span class="skill-icon violet"><svg class="icon"><use href="#i-robot"/></svg></span><h3>Robotics &amp;<br>Automation</h3></article>
+          <article class="skill-card"><span class="skill-icon purple"><svg class="icon"><use href="#i-tools"/></svg></span><h3>Technical<br>Consulting</h3></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="testimonials-section section-light" id="testimonials" aria-labelledby="testimonials-heading">
+      <div class="container">
+        <div class="section-heading-row">
+          <div><div class="section-kicker"><span></span> Clients Feedback</div><p class="section-subtitle" id="testimonials-heading">What collaborators say about working together</p></div>
+          <div class="carousel-controls"><button class="icon-button testimonial-prev" type="button" aria-label="Previous testimonial"><svg class="icon"><use href="#i-arrow-right"/></svg></button><button class="icon-button testimonial-next" type="button" aria-label="Next testimonial"><svg class="icon"><use href="#i-arrow-right"/></svg></button></div>
+        </div>
+        <p class="sample-note">Sample testimonial layout — replace the demo quotes and names with genuine client feedback before publishing.</p>
+        <div class="testimonial-track" id="testimonial-track">
+          <article class="testimonial-card"><div class="avatar avatar-one" aria-hidden="true">AR</div><div class="testimonial-content"><blockquote>“Sarwar delivered an excellent IoT project with great professionalism. Highly recommended!”</blockquote><div class="stars" aria-label="5 out of 5 stars">★★★★★</div><strong>Ahmed Rahman</strong><small>CEO, TechVision</small></div></article>
+          <article class="testimonial-card"><div class="avatar avatar-two" aria-hidden="true">FA</div><div class="testimonial-content"><blockquote>“Very skilled and creative developer. Great communication and support!”</blockquote><div class="stars" aria-label="5 out of 5 stars">★★★★★</div><strong>Fatema Akter</strong><small>Project Manager</small></div></article>
+          <article class="testimonial-card"><div class="avatar avatar-three" aria-hidden="true">RI</div><div class="testimonial-content"><blockquote>“His work quality is outstanding. Will definitely work together again!”</blockquote><div class="stars" aria-label="5 out of 5 stars">★★★★★</div><strong>Rakibul Islam</strong><small>Founder, ElectroHub</small></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="blog-anchor" id="blog" aria-label="Blog information">
+      <div class="container blog-anchor-inner"><div><span class="section-kicker"><span></span> From the Lab</span><h2>Notes, experiments &amp; practical guides</h2><p>Technical articles and build notes will live here as the project library grows.</p></div><a class="button button-soft-outline" href="#contact">Suggest a topic <svg class="icon icon-sm"><use href="#i-arrow-right"/></svg></a></div>
+    </section>
+
+    <section class="contact-section" id="contact" aria-labelledby="contact-heading">
+      <div class="contact-art" aria-hidden="true"><div class="contact-art-glow"></div><svg class="laptop-illustration" viewBox="0 0 440 280"><defs><linearGradient id="screenGlow" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#a43dff"/><stop offset="1" stop-color="#526cff"/></linearGradient></defs><path d="M90 58 283 24l60 147-195 36Z" fill="#170e46" stroke="#8f56ff" stroke-width="3"/><path d="M103 68 274 39l48 122-171 30Z" fill="#090f2d" stroke="#4b63e9" stroke-width="2"/><path d="m174 110-23 22 23 21m46-43 23 22-23 21m-8-55-23 68" fill="none" stroke="url(#screenGlow)" stroke-linecap="round" stroke-linejoin="round" stroke-width="8"/><path d="m62 223 221-43 58 18-224 57Z" fill="#4430a3" stroke="#9e73ff" stroke-width="3"/><path d="m102 219 167-33 27 8-168 34Z" fill="#151d4a"/><path d="m153 239 103-20 28 5-104 22Z" fill="#8d6bff" opacity=".85"/><path d="M353 104c18-20 37-7 35 15l-10 34h-30Z" fill="#603ec5"/><path d="M361 108c-10-25-32-28-39-9 19 0 23 19 24 30M377 124c20-22 37-14 34 6-17-4-24 10-28 21M359 135c-16-7-22 3-16 20 8-6 16-6 24 0" fill="#8b6bff"/><path d="M347 151h36l-4 17h-28Z" fill="#bc81ff"/><circle cx="64" cy="63" r="4" fill="#c04cff"/><circle cx="33" cy="103" r="3" fill="#6e72ff"/><path d="M64 63h34m-65 40h28l19-19h28" stroke="#8b52ff" stroke-width="2" fill="none" opacity=".8"/></svg></div>
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <div class="contact-title"><h2 id="contact-heading">Get In Touch</h2><p>Let's work together on your next project!</p></div>
+          <a class="contact-line" href="tel:+8801712345678"><span><svg class="icon"><use href="#i-users"/></svg></span>+880 1712 345678</a>
+          <a class="contact-line" href="mailto:devsarwar@gmail.com"><span><svg class="icon"><use href="#i-mail"/></svg></span>devsarwar@gmail.com</a>
+          <div class="contact-line"><span><svg class="icon"><use href="#i-pin"/></svg></span>Jhenaidah, Bangladesh</div>
+          <div class="social-links" aria-label="Social links">
+            <a href="#" class="social-placeholder" aria-label="Facebook (add your profile link)" data-placeholder-link="Facebook"><svg class="icon"><use href="#i-facebook"/></svg></a>
+            <a href="#" class="social-placeholder" aria-label="YouTube (add your channel link)" data-placeholder-link="YouTube"><svg class="icon"><use href="#i-youtube"/></svg></a>
+            <a href="#" class="social-placeholder" aria-label="GitHub (add your profile link)" data-placeholder-link="GitHub"><svg class="icon"><use href="#i-github"/></svg></a>
+            <a href="#" class="social-placeholder" aria-label="LinkedIn (add your profile link)" data-placeholder-link="LinkedIn"><svg class="icon"><use href="#i-linkedin"/></svg></a>
+            <a href="#" class="social-placeholder social-x" aria-label="X (add your profile link)" data-placeholder-link="X">𝕏</a>
+          </div>
+        </div>
+        <div class="contact-form-wrap">
+          <h3>Send a Message</h3>
+          <form id="contact-form">
+            <div class="form-row"><label class="sr-only" for="contact-name">Your name</label><input id="contact-name" name="name" type="text" placeholder="Your Name *" autocomplete="name" required><label class="sr-only" for="contact-email">Your email</label><input id="contact-email" name="email" type="email" placeholder="Your Email *" autocomplete="email" required></div>
+            <label class="sr-only" for="contact-subject">Subject</label><input id="contact-subject" name="subject" type="text" placeholder="Subject">
+            <label class="sr-only" for="contact-message">Your message</label><textarea id="contact-message" name="message" rows="4" placeholder="Your Message *" required></textarea>
+            <button class="button button-primary button-lg" type="submit"><svg class="icon icon-sm"><use href="#i-send"/></svg> Send Message</button>
+            <p class="form-note">This static form opens your email app; it does not store or send messages through a server.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-main">
+      <a class="brand footer-brand" href="#home"><span class="brand-mark"><svg class="icon icon-code"><use href="#i-code"/></svg></span><span class="brand-copy"><strong>Sarwar Hossain</strong><small>Engineer &amp; Developer</small></span></a>
+      <nav class="footer-nav" aria-label="Footer navigation"><a href="#home">Home</a><a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#blog">Blog</a><a href="#contact">Contact</a></nav>
+      <div class="footer-social"><span>Follow Me:</span><a href="#" class="social-placeholder" aria-label="Facebook" data-placeholder-link="Facebook"><svg class="icon"><use href="#i-facebook"/></svg></a><a href="#" class="social-placeholder" aria-label="YouTube" data-placeholder-link="YouTube"><svg class="icon"><use href="#i-youtube"/></svg></a><a href="#" class="social-placeholder" aria-label="GitHub" data-placeholder-link="GitHub"><svg class="icon"><use href="#i-github"/></svg></a><a href="#" class="social-placeholder" aria-label="LinkedIn" data-placeholder-link="LinkedIn"><svg class="icon"><use href="#i-linkedin"/></svg></a></div>
+    </div>
+    <div class="container footer-bottom"><p>© <span id="current-year">2026</span> Sarwar Hossain. All rights reserved. <span class="footer-divider">|</span> Built with <svg class="icon heart"><use href="#i-heart"/></svg> using HTML, CSS &amp; JavaScript</p><a class="back-top" href="#top" aria-label="Back to top">↑</a></div>
+  </footer>
+
+  <div class="toast" id="site-toast" role="status" aria-live="polite"></div>
+</body>
+</html>
